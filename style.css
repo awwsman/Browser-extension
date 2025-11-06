@@ -1,0 +1,301 @@
+:root {
+  --Neutral-900: hsl(227, 75%, 14%);
+  --Neutral-800: hsl(226, 25%, 17%);
+  --Neutral-700: hsl(225, 23%, 24%);
+  --Neutral-600: hsl(226, 11%, 37%);
+  --Neutral-300: hsl(0, 0%, 78%);
+  --Neutral-200: hsl(217, 61%, 90%);
+  --Neutral-100: hsl(0, 0%, 93%);
+  --Neutral-0: hsl(200, 60%, 99%);
+
+  --Red-400: hsl(3, 86%, 64%);
+  --Red-500: hsl(3, 71%, 56%);
+  --Red-700: hsl(3, 77%, 44%);
+
+  --Light-Gradient: linear-gradient(180deg, #ebf2fc 0%, #eef8f9 100%);
+  --Dark-Gradient: linear-gradient(180deg, #040918 0%, #091540 100%);
+}
+*,
+::before,
+::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "noto sans", sans-serif;
+}
+body {
+  box-sizing: inherit;
+
+  min-height: 100vh;
+  background: var(--Dark-Gradient);
+}
+.container {
+  width: 375px;
+  max-width: 320px;
+  margin: 2rem auto;
+}
+
+.container.light #icon-sun {
+  display: none;
+}
+
+.heading,
+.button-states button,
+.extension {
+  background-color: var(--Neutral-0);
+  border-radius: 0.5rem;
+}
+.heading {
+  /* border: 2px solid black; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.4rem;
+  cursor: pointer;
+}
+
+.heading #icon-moon {
+  background-color: var(--Neutral-300);
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+}
+.heading #icon-sun {
+  background-color: var(--Neutral-700);
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+}
+.extensions-states {
+  /* outline: 2px solid red; */
+  margin: 2rem 0;
+}
+h1 {
+  text-align: center;
+}
+
+.button-states {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  text-align: center;
+  width: 80%;
+  margin: 0 auto;
+  /* border: 2px solid red; */
+}
+.button-states button {
+  padding: 0.6rem 0rem;
+  border-radius: 1.3rem;
+  font-size: 1rem;
+  flex: 2;
+  cursor: pointer;
+  border: none;
+  text-align: center;
+}
+.dark .button-states button {
+  background-color: var(--Neutral-700);
+  color: var(--Neutral-100);
+}
+
+.light .button-states button {
+  background-color: var(--Neutral-0);
+  color: var(--Neutral-900);
+}
+.button-states button:first-child {
+  /* width: 50px; */
+  flex: 1;
+}
+
+/* active button state */
+.container .button-states button.clicked {
+  background-color: var(--Red-500);
+  color: var(--Neutral-800);
+}
+/* .dark .button-states button.clicked {
+  background-color: var(--Red-500);
+  color: var(--Neutral-800);
+} */
+
+.button-states button:focus {
+  background-color: var(--Neutral-300);
+  border: 2px solid var(--Red-700);
+}
+
+.button-states button:hover {
+  /* opacity: 0.5; */
+  opacity: 0.8;
+}
+
+.extensions {
+  margin: 0 1rem;
+  display: grid;
+  gap: 1rem;
+  grid-auto-rows: 200px;
+}
+
+.extension {
+  border-radius: 1rem;
+  padding: 1rem;
+  display: flex;
+  /* gap: rem; */
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid var(--Neutral-600);
+}
+
+.extension-detail {
+  /* border: 2px solid red; */
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding-bottom: 1.2rem;
+
+  /* height: 130px; */
+}
+
+.extension-detail h2 {
+  text-transform: capitalize;
+}
+
+.extension-btns {
+  /* border: 2px solid red; */
+  display: flex;
+  justify-content: space-between;
+}
+
+.remove-btn {
+  padding: 0.5rem;
+  border: 1px solid var(--Neutral-600);
+  border-radius: 1.5rem;
+  flex: 0.3;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.8s;
+  font-size: 1rem;
+}
+
+.dark .remove-btn {
+  background-color: var(--Neutral-700);
+  color: var(--Neutral-100);
+}
+.dark .remove-btn:hover {
+  background-color: var(--Red-500);
+  border: none;
+  color: var(--Neutral-800);
+}
+
+/* .light .remove-btn {
+  
+} */
+
+.light .remove-btn:hover {
+  background-color: var(--Red-700);
+  color: var(--Neutral-100);
+  border: none;
+}
+
+.remove-btn:focus {
+  background-color: var(--Neutral-600);
+  border: 2px solid var(--Red-700);
+}
+.active-inactive-btn {
+  background-color: var(--Red-700);
+  width: 35px;
+  height: 20px;
+  border-radius: 2rem;
+  align-self: center;
+  position: relative;
+  transition: all 0.5s;
+  cursor: pointer;
+}
+
+.circle {
+  width: 15px;
+  height: 15px;
+  display: block;
+  background-color: white;
+  border-radius: 2rem;
+  position: absolute;
+  top: 2.3px;
+  right: 3px;
+  transition: left 0.5s;
+}
+
+.active-inactive-btn:hover {
+  background-color: var(--Red-500);
+}
+
+.light .active-inactive-btn:hover {
+  background-color: var(--Red-500);
+}
+
+/* When it is inactive */
+.active-inactive-btn.inactive {
+  background-color: var(--Neutral-300);
+}
+.active-inactive-btn.inactive .circle {
+  left: 3px;
+  background-color: var(--Neutral-0);
+}
+
+/* Dark background */
+.container.dark {
+  color: white;
+}
+.container.dark #icon-moon {
+  display: none;
+}
+.container #logo {
+  color: white;
+}
+.container.dark #icon-sun {
+  display: block;
+  /* background-color: black; */
+}
+.container.dark .heading,
+.container.dark .extension {
+  background-color: var(--Neutral-800);
+}
+/* End of dark background */
+.dark .remove-btn:hover {
+  background-color: var(--Red-500);
+  border: none;
+}
+
+.dark .active-inactive-btn:hover {
+  background-color: var(--Red-500);
+}
+
+/* Desktop version */
+
+@media screen and (min-width: 400px) {
+  .container {
+    width: min(85%, 1440px);
+    max-width: 100%;
+
+    display: grid;
+  }
+
+  .extensions-states {
+    display: flex;
+    justify-content: space-between;
+  }
+  h1 {
+    text-align: left;
+  }
+  .button-states {
+    width: 25%;
+    margin: 0;
+  }
+  .extensions {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin: 0;
+  }
+
+  .container .extension {
+    /* border: 2px solid red; */
+    column-gap: 2rem;
+
+    /* flex-direction: row; */
+  }
+}

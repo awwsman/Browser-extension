@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Browser Extension</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container dark">
+      <d iv class="heading">
+        <img src="images/logo.svg" alt="logo" id="logo" />
+        <div class="appearance">
+          <img src="images/icon-moon.svg" alt="icon sun" id="icon-moon" />
+          <img src="images/icon-sun.svg" alt="icon sun" id="icon-sun" />
+        </div>
+      </d>
+
+      <div class="extensions-states">
+        <h1>Extensions List</h1>
+        <div class="button-states">
+          <button class="all clicked">All</button>
+          <button class="active">Active</button>
+          <button class="inactive">Inactive</button>
+        </div>
+      </div>
+      <div class="extensions">
+        <div class="extension" id="devlens">
+          <div class="extension-detail">
+            <img src="images/logo-devlens.svg" alt="Devlens icon" />
+            <div class="extension-about">
+              <h2>DevLens</h2>
+              <p>
+                Quickly inspect page layouts and visualize element boundaries.
+              </p>
+            </div>
+          </div>
+          <div class="extension-btns">
+            <button class="remove-btn">Remove</button>
+            <div class="active-inactive-btn inactive">
+              <span class="circle"></span>
+            </div>
+          </div>
+        </div>
+        <div class="extension" id="stylespy">
+          <div class="extension-detail">
+            <img src="images/logo-style-spy.svg" alt="StyleSpy icon" />
+            <div class="extension-about">
+              <h2>StyleSpy</h2>
+              <p>Instantly analyze and copy CSS from any webpage element.</p>
+            </div>
+          </div>
+          <div class="extension-btns">
+            <button class="remove-btn">Remove</button>
+            <div class="active-inactive-btn inactive">
+              <span class="circle"></span>
+            </div>
+          </div>
+        </div>
+        <div class="extension" id="speedboost">
+          <div class="extension-detail">
+            <img src="images/logo-speed-boost.svg" alt="SpeedBoost icon" />
+            <div class="extension-about">
+              <h2>SpeedBoost</h2>
+              <p>
+                Optimizes browser resource usage to accelerate page loading.
+              </p>
+            </div>
+          </div>
+          <div class="extension-btns">
+            <button class="remove-btn">Remove</button>
+            <div class="active-inactive-btn inactive">
+              <span class="circle"></span>
+            </div>
+          </div>
+        </div>
+        <div class="extension" id="jsonwizard">
+          <div class="extension-detail">
+            <img src="images/logo-json-wizard.svg" alt="JSONWizard icon" />
+            <div class="extension-about">
+              <h2>JSONWizard</h2>
+              <p>
+                Formatis,validates,and prettifies JSON responses in browser.
+              </p>
+            </div>
+          </div>
+          <div class="extension-btns">
+            <button class="remove-btn">Remove</button>
+            <div class="active-inactive-btn inactive">
+              <span class="circle"></span>
+            </div>
+          </div>
+        </div>
+        <div class="extension" id="tabmasterpro">
+          <div class="extension-detail">
+            <img
+              src="images/logo-tab-master-pro.svg"
+              alt="TabMaster Pro icon"
+            />
+            <div class="extension-about">
+              <h2>TabMaster Pro</h2>
+              <p>Organizes browser tabs into groups and sessions.</p>
+            </div>
+          </div>
+          <div class="extension-btns">
+            <button class="remove-btn">Remove</button>
+            <div class="active-inactive-btn inactive">
+              <span class="circle"></span>
+            </div>
+          </div>
+        </div>
+        <div class="extension" id="viewportbuddy">
+          <div class="extension-detail">
+            <img
+              src="images/logo-viewport-buddy.svg"
+              alt="Viewportbuddy icon"
+            />
+            <div class="extension-about">
+              <h2>ViewportBuddy</h2>
+              <p>
+                Simulates various screen resolutins directly withing the
+                browser.
+              </p>
+            </div>
+          </div>
+          <div class="extension-btns">
+            <button class="remove-btn">Remove</button>
+            <div class="active-inactive-btn inactive">
+              <span class="circle"></span>
+            </div>
+          </div>
+        </div>
+        <div class="extension" id="markup-notes">
+          <div class="extension-detail">
+            <img src="images/logo-markup-notes.svg" alt="Markup Notes" />
+            <div class="extension-about">
+              <h2>Markup Notes</h2>
+              <p>
+                Enables annotaion and notes directly onto webpages for
+                collaborative debugging.
+              </p>
+            </div>
+          </div>
+          <div class="extension-btns">
+            <button class="remove-btn">Remove</button>
+            <div class="active-inactive-btn inactive">
+              <span class="circle"></span>
+            </div>
+          </div>
+        </div>
+        <div class="extension" id="gridguides">
+          <div class="extension-detail">
+            <img src="images/logo-grid-guides.svg" alt="GridGuides" />
+            <div class="extension-about">
+              <h2>GridGuides</h2>
+              <p>
+                Overlay customizable grids and alignment guides on any webpage.
+              </p>
+            </div>
+          </div>
+          <div class="extension-btns">
+            <button class="remove-btn">Remove</button>
+            <div class="active-inactive-btn inactive">
+              <span class="circle"></span>
+            </div>
+          </div>
+        </div>
+        <div class="extension" id="palette-picker">
+          <div class="extension-detail">
+            <img src="images/logo-palette-picker.svg" alt="Palette Picker" />
+            <div class="extension-about">
+              <h2>Palette Picker</h2>
+              <p>Instantly extracts color palettes from any webpage.</p>
+            </div>
+          </div>
+          <div class="extension-btns">
+            <button class="remove-btn">Remove</button>
+            <div class="active-inactive-btn inactive">
+              <span class="circle"></span>
+            </div>
+          </div>
+        </div>
+        <div class="extension" id="linkchecker">
+          <div class="extension-detail">
+            <img src="images/logo-link-checker.svg" alt="LinkChecker" />
+            <div class="extension-about">
+              <h2>LinkChecker</h2>
+              <p>Scans and highlights broken links on any page.</p>
+            </div>
+          </div>
+          <div class="extension-btns">
+            <button class="remove-btn">Remove</button>
+            <div class="active-inactive-btn inactive">
+              <span class="circle"></span>
+            </div>
+          </div>
+        </div>
+        <div class="extension" id="dom-snapshot">
+          <div class="extension-detail">
+            <img src="images/logo-dom-snapshot.svg" alt="DOM Snapshot" />
+            <div class="extension-about">
+              <h2>DOM Snapshot</h2>
+              <p>Capture and export DOM structures quickly.</p>
+            </div>
+          </div>
+          <div class="extension-btns">
+            <button class="remove-btn">Remove</button>
+            <div class="active-inactive-btn inactive">
+              <span class="circle"></span>
+            </div>
+          </div>
+        </div>
+        <div class="extension" id="consoleplus">
+          <div class="extension-detail">
+            <img src="images/logo-console-plus.svg" alt="Console Plus" />
+            <div class="extension-about">
+              <h2>Console Plus</h2>
+              <p>
+                Enhanced developer console with advanced flitering and logging.
+              </p>
+            </div>
+          </div>
+          <div class="extension-btns">
+            <button class="remove-btn">Remove</button>
+            <div class="active-inactive-btn inactive">
+              <span class="circle"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
